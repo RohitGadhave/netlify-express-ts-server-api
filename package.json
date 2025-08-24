@@ -1,0 +1,43 @@
+{
+  "name": "netlify-express-ts-server-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "NODE_NO_WARNINGS=1 tsx watch src/index.ts",
+    "build": "tsc",
+    "serve": "netlify dev",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RohitGadhave/netlify-express-ts-server-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/RohitGadhave/netlify-express-ts-server-api/issues"
+  },
+  "homepage": "https://github.com/RohitGadhave/netlify-express-ts-server-api#readme",
+  "devDependencies": {
+    "@netlify/functions": "^4.2.2",
+    "@types/cors": "^2.8.19",
+    "@types/ejs": "^3.1.5",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "dotenv": "^17.2.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "joi": "^18.0.0",
+    "mongoose": "^8.18.0",
+    "serverless-http": "^3.2.0"
+  }
+}
